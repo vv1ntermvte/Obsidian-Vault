@@ -1,10 +1,10 @@
 
-| Datum         | 16/10/2026 11:33                                   |
-| ------------- | -------------------------------------------------- |
+| Datum         | 16/10/2026 11:33                                     |
+| ------------- | ---------------------------------------------------- |
 | Course        | [[1 Fachspezifische Einführung Politikwissenschaft]] |
-| Vortragende/r | Wolfgang Müller                                    |
-| Folien        | ![[3. Rational Choice – Wolfgang Müller.pdf]]      |
-| Tags          | [[Politikwissenschaften]]                          |
+| Vortragende/r | Wolfgang Müller                                      |
+| Folien        | ![[3. Rational Choice – Wolfgang Müller.pdf]]        |
+| Tags          | [[Politikwissenschaften]]                            |
 # Related Topic Notes
 
 - List_of_Topic_Note_Links

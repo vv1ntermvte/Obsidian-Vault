@@ -1,10 +1,10 @@
 
 | Datum         | 13/11/2026 13:17                                          |
 | ------------- | --------------------------------------------------------- |
-| Course        | [[1 Fachspezifische Einführung Politikwissenschaft]]        |
+| Course        | [[1 Fachspezifische Einführung Politikwissenschaft]]      |
 | Vortragende/r |                                                           |
 | Folien        | ![[Global environmental negotiations - Alice Vadrot.pdf]] |
-| Tags          | [[Politikwissenschften]]                                  |
+| Tags          | [[Politikwissenschaften]]                                 |
 # Related Tic Notes
 
 - List_of_Topic_Note_Links
