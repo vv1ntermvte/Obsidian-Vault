@@ -14,7 +14,7 @@ Tags: [[Politikwissenschaften]]
 - [[Der Staat]]
 	- [[Forschungswerkstatt - Warum liberale Staaten an den Klimazielen scheitern]]
 - [[Politische Macht]]
-	- [[Forschungswerkstatt -]]
+	- [[Forschungswerkstatt - Grüne Wende Europa und Lateinamerika]]
 
 # Literature Notes:
 - [[The State - Hay Lister Marsh]]

@@ -24,7 +24,7 @@ Vergleichende Politikwissenschaft
 Die vergleichende Politikwissenschaft vergleicht verschiedene politische Systeme. Da Österreich und die EU eigene politische Systeme sind, fallen sie vor allem in diesen Teilbereich
 
 Exkurs: representative Fälle
-Die Ähnlichkeit von Österreichs politischem System zu dem anderer Staaten schafft die Möglichkeit, es representativ für andere Staaten zu betrachten.
+Die Ähnlichkeit von Österreichs politischem System zu dem anderer Staaten schafft die Möglichkeit, es repräsentativ für andere Staaten zu betrachten.
 
 Was macht Österreich besonders?
 - Sozialpartnerschaft

@@ -4,19 +4,15 @@ Folien:
 [[Politische Theorie – Anna Wieder.pdf]]
 
 Politische Theorie und Ideengeschichte bilden die notwendige Grundlage für den Zugang zur Politikwissenschaft. Arbeit in anderen Subdisziplinen der Politikwissenschaft ist nur möglich mit vorangegangener grundlagentheoretischer Forschung in der politischen Theorie.
-
 ##### Ideengeschichte:
 Sammlung von historischen politischen Theorien, Begriffen, Konzepten, ... um dieses Wissen zu konservieren.
 ##### Politische Theorie:
 'Laboratorium' für Grundlagenarbeit und neue Theoriebildung auf Grundlage der Ideengeschichte.
-
 ##### Selbstverständnis und Aufgaben Politischer Theorie
 Begriffe und Ideen unterliegen einem stetigen sozialen Wandel und müssen daher auch oft mit der Gegenwart in Bezug gesetzt werden. Politische Theorien unterliegen außerdem einer dauernden Selbstreflexion, da sie von anderen Theorien fortwährend in ihrem Begründungsanspruch hinterfragt werden (z.b. Freiheitsbegriff nach marxistischer oder liberaler Theorie) -> Streit um den Gültigkeitsanspruch von Begriffen
-
 ##### als normative Theorie
 deskriptive Theorien sind beschreibende Theorien. Im Gegensatz dazu gehen normative Theorien mit Werturteilen einher und können als Empfehlungen für das politische Handeln interpretiert werden.
 Verstehen und Erklärung aber auch die Vorgabe von Normen und Vorschlägen für die politische Praxis. Starke Überschneidung mit der politischen Philosophie. 
-
 #### Theorie und Praxis
 Theoriebildung hat immer auch einen Durchsetzungsanspruch und wird nicht ohne eine gewisse soziale Prägung oder Voreingenommenheit entwickelt und zielt meist darauf ab, bestehende soziale oder politische Realitäten zu beeinflussen. Theorien sind damit niemals neutral. 
 
