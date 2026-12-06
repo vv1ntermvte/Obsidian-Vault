@@ -7,7 +7,8 @@
 | Tags          | [[Politikwissenschaften]]                            |
 # Related Topic Notes
 
-- List_of_Topic_Note_Links
+- [[03.1_Jahoda_Lazarsfeld_Zeisel_Die_Arbeitslosen_von_Marienthal.pdf]]
+- [[03.2_Lazarsfeld_Prinizipielles_zur_Soziographie.pdf]]
 # Lecture Notes
 
 Welche Beobachtungen können festgehalten werden? Der Prozess des Beobachten transformiert Informationen bereits. Die Auufzeichnung von qualititativen Interviews erfolgt unter der Annahme, dass sich Interviews unter Berücksichtigung all ihrer Konnotationen transkribieren lassen. Tonlage, -höhe, Stimmung, usw. können praktisch aber gar nicht transkribiert werden.
