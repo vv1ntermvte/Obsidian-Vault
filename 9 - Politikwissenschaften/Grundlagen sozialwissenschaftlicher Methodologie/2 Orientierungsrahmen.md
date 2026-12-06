@@ -11,6 +11,7 @@
 # Lecture Notes
 
 ### Methodologische Grundfragen der empirischen Sozialwissenschaften
+
 Empirie: Forschung die sich auf Daten beruft, die durch Beobachtung oder Messung erzeugt wurden
 
 Wie können diese Daten gesammelt werden? Wie können soziale Phänomene mithilfe dieser Daten bestmöglich erklärt und (unter Umständen) vorhergesagt werden?
@@ -25,7 +26,7 @@ Comte: Menschheit durchwandelt mehrere Stadien bis sie ins Wissenschaftliche Zei
 
 ### Empirie
 Steht der Metaphysik gegenüber. Keine Spekulation, kein erfahrungsfreies Wissen. Begründer: Francis Bacon, John Stuart Mill. Wissenschaft ist datenbasiert. Eine Theorie ist eine erklärende Aussage aufgrund empirischer Daten. 
-Theorie-Empirie Kreislauf: Beeinflussen sich Gegenseitig. Theorien werden auf Basis von Empirie aufgestellt und können zu neuen empirischen Daten führen.
+Theorie-Empirie Kreislauf: Beeinflussen sich Gegenseitig. Auf Basis von Theorien werden Hypothesen aufgestellt (Deduktion), mittels empirischer Verfahren werden diese Hypothesen geprüft (Induktion). So können gegebenenfalls neue Theorien entwickelt werden.
 
 ### Gegensatzpaare
 Sozialwissenschaftliche Forschung kann anhand mehrerer Gegensatzpaare klassifiziert werden.
