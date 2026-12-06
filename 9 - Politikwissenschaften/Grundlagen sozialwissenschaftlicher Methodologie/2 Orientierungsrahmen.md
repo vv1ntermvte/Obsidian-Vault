@@ -26,7 +26,7 @@ Comte: Menschheit durchwandelt mehrere Stadien bis sie ins Wissenschaftliche Zei
 
 ### Empirie
 Steht der Metaphysik gegenüber. Keine Spekulation, kein erfahrungsfreies Wissen. Begründer: Francis Bacon, John Stuart Mill. Wissenschaft ist datenbasiert. Eine Theorie ist eine erklärende Aussage aufgrund empirischer Daten. 
-Theorie-Empirie Kreislauf: Beeinflussen sich Gegenseitig. Auf Basis von Theorien werden Hypothesen aufgestellt (Deduktion), mittels empirischer Verfahren werden diese Hypothesen geprüft (Induktion). So können gegebenenfalls neue Theorien entwickelt werden.
+Theorie-Empirie Kreislauf: Beeinflussen sich Gegenseitig. Auf Basis von bestehenden Theorien werden logische Ableitungen vorgenommen (Deduktion) um Hypothesen zu überprüfen, mittels empirischer Verfahren werden (Induktion), also durch Beobachtung und Datenerhebung, können zum Beispiel Korrelationen festgestellt und so neue Hypothesen generiert werden.
 
 ### Gegensatzpaare
 Sozialwissenschaftliche Forschung kann anhand mehrerer Gegensatzpaare klassifiziert werden.
@@ -44,7 +44,7 @@ In der Forschung läuft Erklären und Verstehen allerdings meist parallel. Weber
 ##### Nomothetisch vs. Idiographisch
 Nomothetische Forschung befasst sich mit Gesetzmäßigkeiten. Gegenstand der Forschung ist etwas Allgemeines. Idiographische Forschung befasst sich mit dem Besonderen und Speziellen. 
 
-Idiographische Position: Menschliches Handlung ist höchst dynamisch und folgt nicht eine bestimmbaren Entwicklung. Daher können keine allgemeinen Gesetzmäßigkeiten festgestellt werden. Stattdessen sollen zum Beispiel spezielle gesellschaftliche Phänomene betrachtet werden.
+Idiographische Position: Menschliches Handlung ist höchst dynamisch und folgt nicht eine bestimmbaren Entwicklung. Daher können keine allgemeinen Gesetzmäßigkeiten festgestellt werden. Stattdessen sollen zum Beispiel spezielle gesellschaftliche Phänomene betrachtet und auf ihre Einzigartigkeit hin untersucht werden.
 
 ##### Induktive vs. Deduktiv
 Bei induktiven Erklärungen wird versucht vom Besonderen auf das Allgemeine zu schließen. Beobachtungen werden gemacht und Datenerhoben, aufgrund dieser wird eine Hypothese und Theorie aufgestellt -> Hypothesengenerierend.
