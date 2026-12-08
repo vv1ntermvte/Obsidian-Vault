@@ -20,7 +20,7 @@ Relevant für die Beobachtung ist der Zugang zur zu beobachteten Gruppe, zum Bei
 
 ### Whyte's Street Corner Society
 
-Meilenstein in der Stadtsoziologie. Der Autor William Foote Whyte wollte zeige, dass es innerhalb von Slums sehr wohl eine interne Organisation gibt und nicht einfach Chaos herrscht. Er erkannte, dass er dafür nicht nur Informationen wie Einkommen, Beruf, etc. sammeln, sondern auch die Perspektive der Einwohner nachvollziehen musste.
+Meilenstein in der Stadtsoziologie. Der Autor William Foote Whyte wollte zeigen, dass es innerhalb von Slums sehr wohl eine interne Organisation gibt und nicht einfach Chaos herrscht. Er erkannte, dass er dafür nicht nur Informationen wie Einkommen, Beruf, etc. sammeln, sondern auch die Perspektive der Einwohner nachvollziehen musste.
 
 Dafür lebte er 3 1/2 Jahre bei einer Familie im Ort. 
 
@@ -35,7 +35,7 @@ Whyte dokumentierte die Sozialstrukturen aus Abhängigkeiten, Hierarchien und Be
 Die Arbeit sorgte für ein neues Verständnis für die Rolle der Forschenden in einer Studie aber auch die ethischen Problematiken einer solchen Durchführung (fehlendes Einverständnis der Forschungssubjekte)
 ### Malinowski's Argonauten
 
-Bei Malinowski Ethnographie nicht mehr aus kolonialem Interesse aber durchaus noch an einer neugier für 'das Fremde'. Analysierte das 'Kula', einem Handelssystem auf den Südseeinseln. Er war der Meinung, Phänomene müssten aus sich selbst, also in diesem Fall aus der Perspektive der BewohnerInnen der Inseln betrachtet werden, um sie korrekt verstehen zu können. Als drei Säulen dieses Verständnisses zählt er den Umriss, das Skelett und den Geist der Kultur. 
+Bei Malinowski findet Ethnographie nicht mehr aus kolonialem Interesse aber durchaus noch an einer neugier für 'das Fremde' statt. Analysierte das 'Kula', ein Handelssystem auf den Südseeinseln. Er war der Meinung, Phänomene müssten aus sich selbst, also in diesem Fall aus der Perspektive der BewohnerInnen der Inseln betrachtet werden, um sie korrekt verstehen zu können. Als drei Säulen dieses Verständnisses zählt er den Umriss, das Skelett und den Geist der Kultur. 
 
 Dafür beobachtete er Rituale und das Alltagsleben vor Ort. Malinowski arbeitete sehr induktiv und war der Meinung, das vorgefasste Ideen jeglicher Art ein Störfaktor für wissenschaftliches Denken sind. Indem er sich in die Gesellschaft vor Ort integrierte, versuchte er zu erreichen, dass seine Anwesenheit keine Störquelle für seine Beobachtungen darstellen würde.
 
