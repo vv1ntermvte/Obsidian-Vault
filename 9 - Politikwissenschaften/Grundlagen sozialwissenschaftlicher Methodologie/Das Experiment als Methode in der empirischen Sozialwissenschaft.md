@@ -1,10 +1,10 @@
 
-| Datum         | 2026-11-12 14:59                                     |
-| ------------- | ---------------------------------------------------- |
+| Datum         | 2026-11-12 14:59                                       |
+| ------------- | ------------------------------------------------------ |
 | Course        | [[2 Grundlagen sozialwissenschaftlicher Methodologie]] |
-| Vortragende/r | Katharina T. Paul                                    |
-| Folien        | ![[06_Methodologie_WiSe26_Paul.pdf]]                 |
-| Tags          | [[Politikwissenschaften]]                            |
+| Vortragende/r | Katharina T. Paul                                      |
+| Folien        | ![[06_Methodologie_WiSe26_Paul.pdf]]                   |
+| Tags          | [[Politikwissenschaften]]                              |
 # Related Topic Notes
 
 - List_of_Topic_Note_Links
