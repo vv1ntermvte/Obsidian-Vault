@@ -9,3 +9,5 @@ Tags: [[Politikwissenschaften]]
 - [[Das Experiment als Methode in der empirischen Sozialwissenschaft]]
 - [[Der Vergleich in der Sozialwissenschaft]]
 - [[Methodologische Gegensatzpaare]]
+- [[Wissenschaft, Werte, Verantwortung]]
+- 
