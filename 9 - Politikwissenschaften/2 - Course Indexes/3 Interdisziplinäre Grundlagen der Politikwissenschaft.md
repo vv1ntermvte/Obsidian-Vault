@@ -9,5 +9,7 @@ Tags: [[Politikwissenschaften]]
 - [[5 Politische Geschichtswissenschaft]]
 - [[6 Politische Kulturwissenschaften]]
 - [[7 Interdisziplinäre Klimaforschung im Rahmen des APCC]]
-- [[Politische Ökonomie von Bitcoin im globalen Süden]]
+- [[8 Politische Ökonomie von Bitcoin im globalen Süden]]
+- [[9 Die Politikwissenschaft und ihre Nachbardisziplinen]]
+- 
 
